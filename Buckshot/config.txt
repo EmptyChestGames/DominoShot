@@ -1,1 +1,0 @@
-AllowedCategories=Spongebob, Family Guy, Scott Pilgrim
