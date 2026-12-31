@@ -1,0 +1,8 @@
+# Randomly selected from a Preset 
+AllowedCategories=People Names, Anime, Resonant Stars, Mario, Sonic, COD, Spongebob,Scooby Doo, Classic Cartoons, Rick And Morty, Scott Pilgrim, US Presidents, Supernatural, Marvel, Food, Breaking Bad, GTA, MGS, AI Models,Minecraft, Futurama, Family Guy, Garfield, Helluva Boss
+
+# Insert your own names here, or existing names for guaranteed draws!
+CustomNames=
+
+# If enabled, this will play music in game
+EnableMusic=True
